@@ -74,7 +74,7 @@ export default function Footer({ bgColor }: { bgColor?: string }) {
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-400">
-            <span>© 2025 TTOFL</span>
+            <span>© 2026 TTOFL TECHNOLOGIES PRIVATE LIMITED</span>
             <a href="/privacy_policy/society_cars">Privacy Policy</a>
           </div>
 
