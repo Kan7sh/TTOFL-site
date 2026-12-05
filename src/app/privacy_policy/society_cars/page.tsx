@@ -257,7 +257,7 @@ export default function SocietyCarsPrivacyPolicy() {
             the new terms.
             <div className="font-extrabold">11. Contact Us</div>
             For privacy questions or requests, contact:
-            <div className="font-bold">TTOFL</div>
+            <div className="font-bold">TTOFL TECHNOLOGIES PRIVATE LIMITED</div>
             <div>
               <span className="font-bold">Email: </span>
               <span className="text-[#ff8753]">contact@ttofl.com</span>
