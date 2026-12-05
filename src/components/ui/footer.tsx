@@ -73,11 +73,19 @@ export default function Footer({ bgColor }: { bgColor?: string }) {
             <Image src={logo} alt="Logo" width={140} height={40} />
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-gray-400">
+          <div className="flex flex-col items-center gap-1 text-center text-sm text-gray-400 md:items-start md:text-left">
             <span>© 2026 TTOFL TECHNOLOGIES PRIVATE LIMITED</span>
-            <a href="/privacy_policy/society_cars">Privacy Policy</a>
+            <address className="not-italic">
+              A313, Disha Central Park, Varthur, Vartur, Bangalore South,
+              Bangalore - 560087, Karnataka, India
+            </address>
           </div>
-
+          <a
+            href="/privacy_policy/society_cars"
+            className="text-sm text-gray-400 transition-colors hover:text-white"
+          >
+            Privacy Policy
+          </a>
           <div className="flex items-center justify-center gap-3 text-2xl">
             <a href="#">
               <FaFacebook className="text-blue-500 rounded " />
