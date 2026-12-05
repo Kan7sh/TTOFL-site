@@ -87,14 +87,11 @@ export default function Footer({ bgColor }: { bgColor?: string }) {
             Privacy Policy
           </a>
           <div className="flex items-center justify-center gap-3 text-2xl">
-            <a href="#">
+            <a href="https://www.facebook.com/ttofltechnologies/">
               <FaFacebook className="text-blue-500 rounded " />
             </a>
-            <a href="#">
+            <a href="https://www.instagram.com/ttofltechnologies/">
               <FaInstagram className="text-pink-500 rounded " />
-            </a>
-            <a href="#">
-              <FaXTwitter className="text-white rounded " />
             </a>
             <a href="https://www.linkedin.com/company/ttofl/">
               <FaLinkedin className="text-cyan-600 rounded " />
