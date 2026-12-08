@@ -4,8 +4,6 @@ import {
   FaFacebook,
   FaInstagram,
   FaLinkedin,
-  FaXTwitter,
-  FaYoutube,
 } from "react-icons/fa6";
 import Image from "next/image";
 import logo from "@/assets/images/ttofl_logo.png";
@@ -62,30 +60,33 @@ export default function Footer({ bgColor }: { bgColor?: string }) {
               <li className="cursor-pointer">
                 <Link href="/careers">Careers</Link>
               </li>
+              <li className="cursor-pointer">
+                <Link href="/privacy_policy/society_cars"> Privacy Policy</Link>
+              </li>
             </ul>
           </div>
         </div>
 
         <hr className="border-gray-700 my-10" />
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-center">
-          <div className="flex items-center justify-center gap-3 w-full md:w-auto">
-            <Image src={logo} alt="Logo" width={140} height={40} />
+        <div className="flex flex-col md:flex-row items-center justify-between gap-10">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-center md:justify-start md:text-left">
+            <Image
+              src={logo}
+              alt="Logo"
+              width={140}
+              height={40}
+              className="shrink-0 mr-6"
+            />
+            <div className="flex flex-col gap-1 text-sm text-gray-400">
+              <span className="text-gray-200">© 2026 TTOFL TECHNOLOGIES PRIVATE LIMITED</span>
+              <address className="not-italic">
+                A313, Disha Central Park, Varthur, Vartur, Bangalore South,
+                Bangalore - 560087, Karnataka, India
+              </address>
+            </div>
           </div>
 
-          <div className="flex flex-col items-center gap-1 text-center text-sm text-gray-400 md:items-start md:text-left">
-            <span>© 2026 TTOFL TECHNOLOGIES PRIVATE LIMITED</span>
-            <address className="not-italic">
-              A313, Disha Central Park, Varthur, Vartur, Bangalore South,
-              Bangalore - 560087, Karnataka, India
-            </address>
-          </div>
-          <a
-            href="/privacy_policy/society_cars"
-            className="text-sm text-gray-400 transition-colors hover:text-white"
-          >
-            Privacy Policy
-          </a>
           <div className="flex items-center justify-center gap-3 text-2xl">
             <a href="https://www.facebook.com/ttofltechnologies/">
               <FaFacebook className="text-blue-500 rounded " />
